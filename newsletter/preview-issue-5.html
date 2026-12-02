@@ -1424,6 +1424,8 @@ body,body *{font-variant-numeric:lining-nums}
 .fs-now{margin-top:26px}
 .no-insight{font-family:'Playfair Display',serif;font-style:italic;font-size:18px;color:#fff;border-left:4px solid var(--gold);padding:4px 0 4px 16px;margin:18px 0 0;max-width:760px}
 .rent-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.rent-grid4.r3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:700px){.rent-grid4.r3{grid-template-columns:1fr!important}}
 .rent-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:900px){.rent-grid4{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){.rent-grid4,.rent-grid3{grid-template-columns:1fr}}
@@ -1948,16 +1950,62 @@ body,body *{font-variant-numeric:lining-nums}
   <div class="inner">
     <div class="eyebrow"><span class="eyebrow-text">Rental Market</span><span class="gold-rule"></span></div>
     <h2 class="section-h2" style="margin-bottom:8px;">What landlords are getting. What tenants are paying.</h2>
-    <p class="lead" style="margin:0 0 16px;"><span class="tbd">LEAD: November leases vs. days to sell</span></p>
+    <p class="lead" style="margin:0 0 16px;">Rentals are still moving while sales sit. The three November leases took 9 to 19 days, while homes for sale here have averaged 107. One leased for more than its asking rent. Two homes are listed for sale and for rent at the same time.</p>
     <div class="ls-stats ls-stats4" style="margin-bottom:28px;">
-      <div><b><span class="tbd">#</span></b><span>Leased in November</span></div>
-      <div><b><span class="tbd">#</span></b><span>Avg days to lease</span></div>
-      <div><b><span class="tbd">#</span></b><span>For rent now</span></div>
-      <div><b><span class="tbd">#</span></b><span>For lease across North Oshawa</span></div>
+      <div><b>3</b><span>Leased in November</span></div>
+      <div><b>13</b><span>Avg days to lease</span></div>
+      <div><b>11</b><span>For rent now</span></div>
+      <div><b>107</b><span>Avg days trying to sell, for comparison</span></div>
     </div>
-    
-    <div class="tbd-block"><b>Waiting on MLS pulls #8 and #9</b>Leased cards (Nov 1 to 30) and the size-grouped rent ladder (for rent now vs. leased in November), plus one takeaway line.</div>
-    <p style="font-size:12px;color:var(--grey);margin-top:12px;">Tanglewood comp zone, freehold. Leased Nov 1 to 30, 2026; for rent as of Dec 1, 2026. Street names only. Source: Realm MLS / PropTx (TRREB).</p>
+    <div class="rent-grid4 r3" style="margin-top:4px;">
+      <div style="background:linear-gradient(120deg,#111827 0%,#1C263B 55%,#26344F 100%);border-top:4px solid var(--gold);border-radius:8px;padding:22px;">
+        <div style="font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:12px;">Leased</div>
+        <div style="font-family:'Playfair Display',serif;font-size:30px;font-weight:700;color:#fff;line-height:1;margin-bottom:4px;">$3,900<span style="font-size:16px;font-weight:400;">/mo</span></div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.6);margin-bottom:16px;">Detached &bull; 5 bed</div>
+        <div style="border-top:1px solid rgba(255,255,255,0.12);padding-top:14px;">
+          <div style="font-size:12px;color:rgba(255,255,255,0.6);line-height:1.7;">Cayenne St<br>3,000 to 3,500 sq ft<br>9 days on market</div>
+        </div>
+      </div>
+      <div style="background:linear-gradient(120deg,#111827 0%,#1C263B 55%,#26344F 100%);border-top:4px solid var(--gold);border-radius:8px;padding:22px;">
+        <div style="font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:12px;">Leased</div>
+        <div style="font-family:'Playfair Display',serif;font-size:30px;font-weight:700;color:#fff;line-height:1;margin-bottom:4px;">$3,275<span style="font-size:16px;font-weight:400;">/mo</span></div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.6);margin-bottom:16px;">Detached &bull; 4 bed</div>
+        <div style="border-top:1px solid rgba(255,255,255,0.12);padding-top:14px;">
+          <div style="font-size:12px;color:rgba(255,255,255,0.6);line-height:1.7;">Rexton Dr<br>2,000 to 2,500 sq ft<br>11 days on market</div>
+        </div>
+      </div>
+      <div style="background:linear-gradient(120deg,#111827 0%,#1C263B 55%,#26344F 100%);border-top:4px solid var(--gold);border-radius:8px;padding:22px;">
+        <div style="font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:12px;">Leased</div>
+        <div style="font-family:'Playfair Display',serif;font-size:30px;font-weight:700;color:#fff;line-height:1;margin-bottom:4px;">$2,950<span style="font-size:16px;font-weight:400;">/mo</span></div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.6);margin-bottom:16px;">Townhouse &bull; 3 bed</div>
+        <div style="border-top:1px solid rgba(255,255,255,0.12);padding-top:14px;">
+          <div style="font-size:12px;color:rgba(255,255,255,0.6);line-height:1.7;">Horace Duncan Cres<br>1,500 to 2,000 sq ft<br>19 days on market</div>
+        </div>
+      </div>
+    </div>
+    <div class="rc">
+      <div class="rc-title">Full detached homes by size: for rent now vs. leased in November</div>
+      <div class="lad">
+        <div class="lad-grp">1,500 to 2,000 sq ft</div>
+        <div class="lad-row"><div class="lad-name">Klondike</div><div class="lad-track"><span class="lad-bar lad-a" style="width:30.00%"><span class="lad-v">$3,100</span></span></div><div class="lad-tag lad-at">For rent</div></div>
+        <div class="lad-grp">2,000 to 2,500 sq ft</div>
+        <div class="lad-row"><div class="lad-name">Rexton</div><div class="lad-track"><span class="lad-bar lad-l" style="width:38.75%"><span class="lad-v">$3,275</span></span></div><div class="lad-tag lad-lt">Leased Nov</div></div>
+        <div class="lad-row"><div class="lad-name">Klondike</div><div class="lad-track"><span class="lad-bar lad-a" style="width:22.50%"><span class="lad-v">$2,950</span></span></div><div class="lad-tag lad-at">For rent</div></div>
+        <div class="lad-grp">2,500 to 3,000 sq ft</div>
+        <div class="lad-row"><div class="lad-name">Klondike</div><div class="lad-track"><span class="lad-bar lad-a" style="width:95.00%"><span class="lad-v">$4,400</span></span></div><div class="lad-tag lad-at">For rent</div></div>
+        <div class="lad-row"><div class="lad-name">Coppermine</div><div class="lad-track"><span class="lad-bar lad-a" style="width:75.00%"><span class="lad-v">$4,000</span></span></div><div class="lad-tag lad-at">For rent</div></div>
+        <div class="lad-row"><div class="lad-name">Binbrook</div><div class="lad-track"><span class="lad-bar lad-a" style="width:75.00%"><span class="lad-v">$4,000</span></span></div><div class="lad-tag lad-at">For rent</div></div>
+        <div class="lad-row"><div class="lad-name">Klondike</div><div class="lad-track"><span class="lad-bar lad-a" style="width:50.00%"><span class="lad-v">$3,500</span></span></div><div class="lad-tag lad-at">For rent</div></div>
+        <div class="lad-row"><div class="lad-name">Cayenne</div><div class="lad-track"><span class="lad-bar lad-a" style="width:40.00%"><span class="lad-v">$3,300</span></span></div><div class="lad-tag lad-at">For rent</div></div>
+        <div class="lad-grp">3,000 sq ft and up</div>
+        <div class="lad-row"><div class="lad-name">Beckman</div><div class="lad-track"><span class="lad-bar lad-a" style="width:72.50%"><span class="lad-v">$3,950</span></span></div><div class="lad-tag lad-at">For rent</div></div>
+        <div class="lad-row"><div class="lad-name">Cayenne</div><div class="lad-track"><span class="lad-bar lad-l" style="width:70.00%"><span class="lad-v">$3,900</span></span></div><div class="lad-tag lad-lt">Leased Nov</div></div>
+      </div>
+      <div class="rc-legend"><span><i class="lad-key lad-l"></i>Leased in November</span><span><i class="lad-key lad-a"></i>For rent now (asking)</span></div>
+      <p class="lad-also">Also for rent: 2 basement apartments ($1,600 to $1,900) and 1 townhouse ($3,199).</p>
+    </div>
+    <p class="sold-take" style="margin:18px 0 0;">Five homes of 2,500 to 3,000 sq ft are for rent, asking $3,300 to $4,400, and none of that size leased in November. The three that did lease went in under three weeks, one above its asking rent.</p>
+    <p style="font-size:12px;color:var(--grey);margin-top:12px;">Tanglewood comp zone, freehold. Leased Nov 1 to 30, 2026; for rent as of Dec 2, 2026. Street names only. Source: Realm MLS / PropTx (TRREB).</p>
     <div class="ls-cta-row"><a class="btn-gold ls-cta" href="mailto:tanglewood@smarterrealestate.ca?subject=What%20would%20my%20home%20rent%20for%3F&body=Hi%20Jeff%2C%0A%0AWhat%20would%20my%20home%20rent%20for%3F%20My%20address%20is%3A%20%0A%0AThanks!">Thinking of renting out your home? Ask me what it would rent for. Free, no obligation &rarr;</a></div>
   </div>
 </section>
@@ -1970,7 +2018,7 @@ body,body *{font-variant-numeric:lining-nums}
     <div class="outlook outlook3">
       <div><b>If you're buying</b><p>Builders are still competing hard, and the temporary HST rebate on new homes is set to end March 31, 2027, unless governments extend it. If you're comparing new and resale, ask what the rebate is worth on the home you're looking at. And get pre-approved: the Bank of Canada decides again December 9.</p></div>
       <div><b>If you're selling</b><p>Spring usually brings more buyers out, and more homes for them to choose from. This year in the comp zone, 5 homes sold and 26 came off the market without selling. The homes that sold this year started close to what buyers were paying. That won't change in the spring.</p></div>
-      <div><b>If you're renting out</b><p><span class="tbd">ONE FACT from pulls #8-9 (days to lease, rents by size)</span> Price to what tenants are actually paying for a home your size, not to what's still sitting.</p></div>
+      <div><b>If you're renting out</b><p>In November, three homes leased in 9 to 19 days, while five larger homes still sit at $3,300 to $4,400. Price to what tenants are actually paying for a home your size, not to what's still sitting.</p></div>
     </div>
   </div>
 </section>
